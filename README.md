@@ -64,7 +64,7 @@
   </tr>
   <tr>
     <td colspan="2" align="center">
-      <img src="https://github-trophies.vercel.app/?username=theritiktiwari&theme=algolia&no-bg=true&no-frame=true&rank=SECRET,SSS,SS,S" alt="Trophies" width="100%" />
+      <img src="https://github-trophies.vercel.app/?username=theritiktiwari&theme=algolia&no-bg=true&no-frame=true&rank=SECRET,SSS,SS,S,AAA,AA" alt="Trophies" width="100%" />
       </td>
   </tr>
   <tr>
